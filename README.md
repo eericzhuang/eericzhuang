@@ -2,12 +2,23 @@
 
 **Computer Science & Mathematics @ Washington University in St. Louis**
 
-Interested in AI/ML research, applied machine learning, and building intelligent systems.
+I build practical AI/ML systems and explore how intelligent tools can support research, decision-making, and real-world workflows.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-zhuang-b6a1903b0/)
+[![GitHub](https://img.shields.io/badge/GitHub-eericzhuang-181717?style=flat&logo=github&logoColor=white)](https://github.com/eericzhuang)
 
 - 🎓 B.S. in Computer Science and Mathematics at Washington University in St. Louis
-- 🔬 Research interests: LLMs, computer vision, machine learning, and decision-making systems
-- 🛠️ Building practical AI systems through research and engineering projects
+- 🔬 Interests: LLMs, computer vision, applied machine learning, and decision-making systems
 - 📍 St. Louis, Missouri
+
+## Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**Terminator**](https://github.com/eericzhuang/HackWashU-Fly-Me-to-the-Moon) | Recovers invisible pen impressions using multi-angle illumination, image alignment, photometric stereo, and OCR. Built for HackWashU 2026. |
+| [**Workday Student Companion**](https://github.com/eericzhuang/student-companion) | Chrome extension for schedule planning, conflict detection, instructor ratings, and multi-degree progress tracking. |
+| [**Dialogue Divergence Tree**](https://github.com/eericzhuang/dialogue-divergence-tree) | Local-first interface for exploring multiple divergent LLM responses in a navigable conversation tree. |
+| [**First Move**](https://github.com/eericzhuang/First-Move) | Agentic application assistant that adapts its strategy to a candidate's resume and target role; top 12 at a 400+ participant hackathon. |
 
 ## Research & Experience
 
@@ -16,36 +27,33 @@ Interested in AI/ML research, applied machine learning, and building intelligent
 | Clinical LLMs | Contributed to MIRA, an LLM-based diagnostic support system for pancreatic diseases |
 | Computer Vision | YOLO-based adverse-weather detection and optical link tracking |
 | Scientific Computing | Bayesian optimization for SiC crystal-growth furnace simulation calibration |
-| Human Decision-Making | Structured human-decision data curation for research on decision-making and LLM behavior |
-
-## Selected Projects
-
-**KeyPath — AI-Powered Property Management Decision Support**
-
-- Developed ML workflows for lease-renewal risk and maintenance urgency prediction.
-- Built point-in-time feature pipelines, FastAPI scoring endpoints, and deterministic ROI calculations.
-
-**Terminator — HackWashU 2026**
-
-- Built an invisible-ink recovery pipeline using photometric stereo and multi-angle illumination reconstruction.
-
-**Student Companion for Workday**
-
-- Developed a Chrome extension for schedule conflict detection, course planning, and GPA what-if analysis.
-
-**Dialogue Divergence Tree — HackWashU AI Build Challenge**
-
-- Won 3rd place among 100+ teams with a branching LLM interface supporting parallel response exploration.
+| Human Decision-Making | Curating structured human-decision records for research on decision-making and LLM behavior |
 
 ## Technical Skills
 
-**Languages:** Python, TypeScript, JavaScript, Java, C++, SQL, R, MATLAB
+**Languages**
 
-**AI / ML:** PyTorch, scikit-learn, YOLO, OpenCV, BoTorch, LangGraph, RAG
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-**Engineering:** FastAPI, React, PostgreSQL, Docker, Git, NumPy, Pandas
+**AI / ML**
 
-## Links
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
-- [LinkedIn](https://www.linkedin.com/in/eric-zhuang-b6a1903b0/)
-- [GitHub](https://github.com/eericzhuang)
+**Engineering**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/eric-zhuang-b6a1903b0/) · [GitHub](https://github.com/eericzhuang)
