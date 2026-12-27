@@ -16,6 +16,8 @@ I build practical AI/ML systems and explore how intelligent tools can support re
 | Project | What it does |
 |---|---|
 | [**Terminator**](https://github.com/eericzhuang/HackWashU-Fly-Me-to-the-Moon) | Recovers invisible pen impressions using multi-angle illumination, image alignment, photometric stereo, and OCR. Built for HackWashU 2026. |
+| [**KeyPath**](https://github.com/eericzhuang/KeyPath) | Resident-retention and NOI decision-support prototype that estimates renewal and maintenance risk from point-in-time event data, explains risk drivers, and proposes human-reviewed actions with auditable ROI calculations. Uses synthetic data. |
+| [**MIRA**](https://github.com/eericzhuang/MIRA) | Collaborative clinical-LLM research project exploring structured diagnostic workflows, evidence-grounded reasoning, evaluation/replay infrastructure, and reliability safeguards. Public repository is a curated code snapshot, not the complete platform. |
 | [**Workday Student Companion**](https://github.com/eericzhuang/student-companion) | Chrome extension for schedule planning, conflict detection, instructor ratings, and multi-degree progress tracking. |
 | [**Dialogue Divergence Tree**](https://github.com/eericzhuang/dialogue-divergence-tree) | Local-first interface for exploring multiple divergent LLM responses in a navigable conversation tree. |
 | [**First Move**](https://github.com/eericzhuang/First-Move) | Agentic application assistant that adapts its strategy to a candidate's resume and target role; top 12 at a 400+ participant hackathon. |
@@ -24,7 +26,6 @@ I build practical AI/ML systems and explore how intelligent tools can support re
 
 | Area | Work |
 |---|---|
-| Clinical LLMs | Contributed to MIRA, an LLM-based diagnostic support system for pancreatic diseases |
 | Computer Vision | YOLO-based adverse-weather detection and optical link tracking |
 | Scientific Computing | Bayesian optimization for SiC crystal-growth furnace simulation calibration |
 | Human Decision-Making | Curating structured human-decision records for research on decision-making and LLM behavior |
